@@ -6,6 +6,10 @@ My Python practice projects and coding journey.
 - Caesar Cipher Encryption
 - Vigenere Cipher Encryption
 - Credit Card Validator (Luhn Algorithm)
+- Expense Tracker
+- One Bits Finder
+- Roman Numeral Converter
+- Snake Case Converter
 
 ## What I'm Learning
 - Python fundamentals
